@@ -1,9 +1,0 @@
-data_loader
-fits_reader
-inspect_controls
-model_positional
-model_spectral
-model_veto
-run_preunblind_controls
-run_unblind
-upper_limit
