@@ -1,5 +1,7 @@
 # Blind Search for Unassociated Fermi-LAT 4FGL-DR4 Pion-Bump Gamma-Ray Sources Coincident with Gaia DR3 Stars Within 30 pc
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162624.svg)](https://doi.org/10.5281/zenodo.25162624)
+
 A blind, pre-registered technosignature search for steady proton-antiproton ($p\bar{p} \to \pi^0 \to 2\gamma$) annihilation emission around nearby stars within 30 pc, cross-matching the 14-year Fermi-LAT 4FGL-DR4 catalog (`gll_psc_v35.fit`) against ESA Gaia DR3 (`parallax >= 33.3333 mas`, `parallax_over_error >= 5`).
 
 ---
@@ -93,6 +95,16 @@ python3 src/run_unblind.py data/gll_psc_v35.fit data/gaia_dr3_30pc.csv \
   results/results_preunblind.json results/results_unblind.json \
   --unblind-confirmed --no-simbad
 ```
+
+---
+
+## Citation
+
+If you use this code, data manifest, or analysis, please cite:
+
+- Pinho, R. (2026). *Blind Search for Unassociated Fermi-LAT 4FGL-DR4 Pion-Bump Gamma-Ray Sources Coincident with Gaia DR3 Stars Within 30 pc* (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25162624 (Concept DOI: https://doi.org/10.5281/zenodo.25162623)
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable metadata.
 
 ---
 
