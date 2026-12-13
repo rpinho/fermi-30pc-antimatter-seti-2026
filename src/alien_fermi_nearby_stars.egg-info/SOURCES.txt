@@ -1,0 +1,16 @@
+pyproject.toml
+src/data_loader.py
+src/fits_reader.py
+src/inspect_controls.py
+src/model_positional.py
+src/model_spectral.py
+src/model_veto.py
+src/run_preunblind_controls.py
+src/run_unblind.py
+src/upper_limit.py
+src/alien_fermi_nearby_stars.egg-info/PKG-INFO
+src/alien_fermi_nearby_stars.egg-info/SOURCES.txt
+src/alien_fermi_nearby_stars.egg-info/dependency_links.txt
+src/alien_fermi_nearby_stars.egg-info/requires.txt
+src/alien_fermi_nearby_stars.egg-info/top_level.txt
+tests/test_pipeline.py

@@ -1,0 +1,92 @@
+{
+  "upper_limit_95cl": {
+    "poisson_95_zero": 2.995732273553991,
+    "tier2_unassoc_lowb": {
+      "total": 138,
+      "clean": 42,
+      "frac": 0.30434782608695654
+    },
+    "tier2_unassoc_highb": {
+      "total": 45,
+      "clean": 39,
+      "frac": 0.8666666666666667
+    },
+    "isotropic_weights": {
+      "w_low_lt10": 0.17364817766693033,
+      "w_high_ge10": 0.8263518223330697
+    },
+    "eff_flags0_iso": 0.7690210247322189,
+    "eff_inj_tier2": 0.92,
+    "eff_total_clean": 0.7074993427536415,
+    "n_true_95": 4.2342544968230955,
+    "n_clean_stars": 8119,
+    "f95_primary_tier2_clean": 0.0005215241405127596,
+    "n_clean_ruwe_lt2_stars": 6972,
+    "f95_post_ruwe_pre_simbad": 0.0006073227907089925,
+    "energy_flux100_tier2_clean_erg_cm2_s": {
+      "n": 81,
+      "p10": 2.372656758564684e-12,
+      "median": 5.0031749576628926e-12,
+      "p90": 1.4160334363411131e-11
+    },
+    "luminosity_median_30pc_erg_s": 5.3876472622802826e+29,
+    "luminosity_median_3pc_erg_s": 5.38764726228028e+27
+  },
+  "leave_one_out_controls": {
+    "W 44": {
+      "ic443": 0.965118823446993,
+      "ppbar": 0.8470786093382967,
+      "loo_best_corr": 0.965118823446993,
+      "passes_tier2_loo": true
+    },
+    "IC 443": {
+      "w44": 0.960548441308021,
+      "ppbar": 0.7777007167704161,
+      "loo_best_corr": 0.960548441308021,
+      "passes_tier2_loo": true
+    }
+  },
+  "bright_stars_30pc_matches": 0,
+  "gaia_crowding_breakdown": {
+    "all_poe_ge5": {
+      "n": 9374,
+      "density_deg2": [
+        0.3171,
+        0.2783,
+        0.2197,
+        0.212,
+        0.2093
+      ]
+    },
+    "clean_G_lt17_poe_ge10": {
+      "n": 8119,
+      "density_deg2": [
+        0.1911,
+        0.1995,
+        0.1998,
+        0.1971,
+        0.1959
+      ]
+    },
+    "clean_ruwe_lt2": {
+      "n": 6972,
+      "density_deg2": [
+        0.1697,
+        0.1724,
+        0.1728,
+        0.167,
+        0.168
+      ]
+    },
+    "faint_G_ge18": {
+      "n": 993,
+      "density_deg2": [
+        0.1188,
+        0.0734,
+        0.013,
+        0.0084,
+        0.0075
+      ]
+    }
+  }
+}
